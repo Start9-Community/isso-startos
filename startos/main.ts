@@ -31,13 +31,13 @@ export const main = sdk.setupMain(async ({ effects }) => {
     { imageId: 'isso' },
     sdk.Mounts.of()
       .mountVolume({
-        volumeId: 'main',
+        volume: sdk.volumes.main,
         subpath: dbSubpath,
         mountpoint: dbDir,
         readonly: false,
       })
       .mountVolume({
-        volumeId: 'main',
+        volume: sdk.volumes.main,
         subpath: configSubpath,
         mountpoint: configDir,
         readonly: true,
